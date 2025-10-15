@@ -1,0 +1,36 @@
+Source Tables:
+Sailors Table
+ 
+Boats Table
+
+Reserves Table
+Find the names of sailors who have reserved a red or a green boat
+SELECT s.sname
+FROM sailors s, reserves r, boats b
+WHERE s.sid = r.sid AND b.bid = r.bid AND b.bcolor = 'Red'
+UNION
+SELECT s1.sname
+FROM sailors s1, reserves r1, boats b1
+WHERE s1.sid = r1.sid AND r1.bid = b1.bid AND b1.bcolor = 'Green';
+SNAME
+Dustin
+Horatio
+Lubber
+Ravi
+Find the names of sailors who have reserved a red or a green boat
+SELECT s.sname
+FROM sailors s, reserves r, boats b
+WHERE s.sid = r.sid AND b.bid = r.bid AND b.bcolor = 'Red'
+UNION ALL
+SELECT s1.sname
+FROM sailors s1, reserves r1, boats b1
+WHERE s1.sid = r1.sid AND r1.bid = b1.bid AND b1.bcolor = 'Green';
+SNAME
+Dustin
+Lubber
+Horatio
+Dustin
+Lubber
+Dustin
+Lubber
+Ravi

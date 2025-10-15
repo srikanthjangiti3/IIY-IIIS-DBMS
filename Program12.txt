@@ -1,0 +1,5 @@
+Creating View:
+        CREATE VIEW myview AS
+   SELECT rollno, name FROM st1;   view created
+Display Views and Tables in your login
+   SELECT * FROM tab;

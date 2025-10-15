@@ -1,0 +1,15 @@
+SELECT s.sname
+FROM sailors s
+WHERE EXISTS (
+    SELECT *
+    FROM reserves r
+    WHERE s.sid = r.sid AND r.bid = 103
+);
+SNAME
+Brutus
+Andy
+Horatio
+Zobra
+Art
+Bob
+Rusty

@@ -1,0 +1,20 @@
+Find the sailor id with the highest rating
+SELECT s.sid
+FROM sailors s
+WHERE s.rating >= ALL (
+    SELECT s1.rating
+    FROM sailors s1);
+SID
+71
+58
+Find the sailor id whose rating is better than some sailor called andy
+SELECT s.sid
+FROM sailors s
+WHERE s.rating > ANY (
+    SELECT s1.rating
+    FROM sailors s1
+    WHERE s1.sname = 'Andy');
+SID
+71
+58
+74

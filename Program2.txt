@@ -1,0 +1,43 @@
+Select AVG(amount) from company;
+
+Find the Sum of salaries of company
+  Select SUM(amount) from company;
+
+Find the Maximum amount of company
+  Select Max(amount) from company;
+
+
+
+
+
+Find the Minimum amount of company
+Select Min(amount) from company;
+
+
+
+Find the number of rows in a company
+Select Count(*) from company;
+
+
+Find the sum of amount of each company.
+   Select company,sum(amount) from company group by company;
+
+
+Find the minimum amount of each company.
+Select company,min(amount) from company group by company;
+
+Find the maximum amount of each company.
+select company,max(amount) from company group by company;
+
+
+Find the count of all the rows grouped by each company name.
+select company,count(*) from company group by company;
+
+Find the count of all the rows grouped by each company name & having count greater than 1.
+Select company,count() from company group by company having count()>1;
+
+
+
+
+Find the sum of amount of each company and having sum of amount greater than 10000.
+Select company,sum(amount) from company group by company having sum(amount)>10000;

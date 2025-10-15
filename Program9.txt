@@ -1,0 +1,11 @@
+SELECT s.sname
+FROM sailors s
+WHERE EXISTS (
+    SELECT *
+    FROM reserves r
+    WHERE s.sid = r.sid AND r.bid = 103
+);
+SNAME
+Dustin
+Lubber
+Ravi

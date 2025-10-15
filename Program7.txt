@@ -1,0 +1,15 @@
+SELECT s.sname
+FROM sailors s
+WHERE s.sid NOT IN (
+    SELECT r.sid
+    FROM reserves r
+    WHERE r.bid = 103);
+
+SNAME
+Brutus
+Andy
+Horatio
+Zobra
+Art
+Bob
+Rusty

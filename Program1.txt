@@ -1,0 +1,16 @@
+CREATE TABLE students (
+         rollno VARCHAR2(30),name VARCHAR2(30)
+     );Table Created
+Inserting Data into the table
+INSERT INTO students VALUES ('24B11AI478', 'Samith');
+-- 1 row(s) inserted.
+
+INSERT INTO students VALUES ('24B11AI076', 'Savi');
+     -- 1 row(s) inserted.
+
+Displaying Data from the table
+select * from students;
+ROLLNO	NAME
+24B11AI478	Samith
+24B11AI076	Siva 
+select name from students;
